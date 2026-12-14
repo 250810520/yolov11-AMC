@@ -1,0 +1,5 @@
+train: images/jpg-train
+val: images/jpg-val
+test: images/jpg-test
+nc: 6
+names: [DaiSha, DuanSha, MianQiu, PoDong, TuoSha, WuZi]
