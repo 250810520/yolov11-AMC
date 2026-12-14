@@ -2,7 +2,26 @@
 
 Surface defect detection using a modified [Ultralytics](https://github.com/ultralytics/ultralytics) codebase.
 
-[Download the project as a ZIP](https://github.com/250810520/yolov11-AMC/archive/refs/heads/main.zip)
+## Downloads
+
+- [All code, weights and six datasets](https://github.com/250810520/yolov11-AMC/archive/refs/heads/main.zip) · approximately 4.12 GB extracted
+- [Code, weights and the lv dataset](https://github.com/250810520/yolov11-AMC/archive/8f58f563619bec09f31bf52920d72371c65c7d8b.zip) · 61 MB ZIP
+
+The smaller download includes the files used in the CPU example below.
+
+### Dataset splits
+
+The counts refer to image files. Each image has a matching YOLO annotation file in the corresponding labels directory.
+
+| Folder under `datasets/` | Train | Validation | Test | Total |
+| --- | ---: | ---: | ---: | ---: |
+| lv | 1,458 | 162 | 180 | 1,800 |
+| Aluminium data | 1,508 | 188 | 189 | 1,885 |
+| Bearing data | 868 | 108 | 109 | 1,085 |
+| cloth_811 | 1,691 | 211 | 211 | 2,113 |
+| VOC2007 data | 2,501 | 2,510 | 2,510 | 7,521 |
+| Wood data | 3,470 | 992 | 495 | 4,957 |
+| **Total** | **11,496** | **4,171** | **3,694** | **19,361** |
 
 ## Getting started
 
