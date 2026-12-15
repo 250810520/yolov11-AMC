@@ -1,0 +1,6 @@
+path: D:/USM/yolov11 5 datasets/yolov11 Cloth/datasets/cloth_811_seed42
+train: images/jpg-train
+val: images/jpg-val
+test: images/jpg-test
+nc: 6
+names: [DaiSha, DuanSha, MianQiu, PoDong, TuoSha, WuZi]
